@@ -1,0 +1,190 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    color: #1f2937;
+}
+
+.app-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px 25px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #6b7280;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.form-card,
+.receipt-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.form-card h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+button {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.receipt {
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px dashed #9ca3af;
+    background: white;
+}
+
+.receipt-header {
+    text-align: center;
+}
+
+.receipt-header h2 {
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+.receipt-header p,
+.receipt-header small {
+    color: #6b7280;
+}
+
+.receipt-info {
+    margin: 20px 0;
+}
+
+.receipt-info p {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.receipt-row,
+.receipt-total {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+}
+
+.receipt-total {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.receipt-footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+@media (max-width: 750px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    header,
+    .form-card {
+        display: none;
+    }
+
+    .app-container {
+        padding: 0;
+    }
+
+    .content {
+        display: block;
+    }
+
+    .receipt-card {
+        padding: 0;
+        box-shadow: none;
+    }
+
+    .receipt {
+        border: none;
+    }
+}
+
+
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
