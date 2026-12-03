@@ -35,6 +35,7 @@ ipcMain.handle('get-printers', async (event) => {
     return await event.sender.getPrintersAsync();
 });
 
+
 // Print receipt
 ipcMain.handle('print-receipt', async (event, printerName) => {
 
